@@ -96,5 +96,3 @@ docs/                report outline
 6. After the first deploy, run `npm run seed` once from your Mac with the same `MONGODB_URI` in your `.env` so the live site has the sample data.
 7. Free instances sleep after inactivity, so open the URL before your demo to wake it up.
 
-## AI-use disclosure
-_Fill this in honestly. Example: "AI (Claude) was used to generate the initial project scaffold. I reviewed, tested and understand all code, and modified it as follows: ..."_
