@@ -38,7 +38,7 @@ Students report lost or found items, search and filter listings, comment on post
 5. Start the server: `npm start` (or `npm run dev` to auto-restart on changes)
 6. Open http://localhost:3000
 
-### Demo accounts (created by the seed script)
+
 | Role | Email | Password |
 |---|---|---|
 | Admin | admin@sai.edu | Admin@123 |
