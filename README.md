@@ -4,7 +4,8 @@ Full-stack web application for **Web Technology and Internet Programming** (Sai 
 Students report lost or found items, search and filter listings, comment on posts, submit claims and track recovery requests.
 
 **Live URL:** _add your deployed link here_  
-**GitHub:** _add your repository link here_
+
+
 
 ## Tech stack
 | Layer | Technology |
