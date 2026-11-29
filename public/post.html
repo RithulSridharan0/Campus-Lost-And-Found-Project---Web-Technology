@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post an item | Campus Lost &amp; Found</title>
+<meta name="description" content="Report and find lost items on the Sai University campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<section class="container section">
+  <h1 id="page-title">Post a lost or found item</h1>
+  <p class="lead">The more detail you give, the easier it is to match an item with its owner.</p>
+  <form id="item-form" class="form-card" novalidate>
+    <fieldset class="type-pick"><legend>What happened?</legend>
+      <label><input type="radio" name="type" value="lost" checked> I lost something</label>
+      <label><input type="radio" name="type" value="found"> I found something</label>
+    </fieldset>
+    <div class="field"><label for="title">Item name</label><input id="title" name="title" type="text" required minlength="3" maxlength="80" placeholder="e.g. Black wireless earbuds case"></div>
+    <div id="dup-box" class="alert" role="status" hidden></div>
+    <div class="row2">
+      <div class="field"><label for="category">Category</label><select id="category" name="category" required><option value="" disabled selected>Choose one</option><option value="Electronics">Electronics</option><option value="Books &amp; Stationery">Books &amp; Stationery</option><option value="ID &amp; Cards">ID &amp; Cards</option><option value="Keys">Keys</option><option value="Clothing">Clothing</option><option value="Bags">Bags</option><option value="Accessories">Accessories</option><option value="Other">Other</option></select></div>
+      <div class="field"><label for="date">Date lost or found</label><input id="date" name="date" type="date" required></div>
+    </div>
+    <div class="field"><label for="location">Location</label><input id="location" name="location" type="text" required maxlength="100" list="places" placeholder="e.g. Library, 2nd floor"><datalist id="places"><option value="Library"><option value="Main Block"><option value="Cafeteria"><option value="Sports Complex"><option value="Hostel Block"><option value="Computer Lab"><option value="Auditorium"><option value="Parking Area"></datalist></div>
+    <div class="field"><label for="description">Description</label><textarea id="description" name="description" rows="4" required minlength="10" maxlength="1000" placeholder="Colour, brand, marks, contents. Do not post private details like ID numbers."></textarea></div>
+    <div class="field" id="image-field"><label for="image">Photo (optional)</label><input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp"><p class="hint">JPG, PNG or WebP, up to 2 MB.</p><img id="preview" alt="Preview of the chosen photo" hidden style="max-height:160px;margin-top:.5rem;border-radius:8px"></div>
+    <p id="form-error" class="form-error" role="alert" hidden></p>
+    <button id="submit-btn" class="btn" type="submit">Post item</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script type="module" src="/js/post.js"></script>
+</body>
+</html>

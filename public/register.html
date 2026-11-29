@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up | Campus Lost &amp; Found</title>
+<meta name="description" content="Report and find lost items on the Sai University campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<section class="container section">
+  <h1>Create your account</h1>
+  <form id="auth-form" class="form-card" data-mode="register" novalidate>
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" required minlength="2" maxlength="60" autocomplete="name"></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+    <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" required minlength="8" autocomplete="new-password"><p class="hint">At least 8 characters.</p></div>
+    <p id="form-error" class="form-error" role="alert" hidden></p>
+    <button class="btn" type="submit">Sign up</button>
+    <p class="hint">Already registered? <a href="/login.html">Log in</a>.</p>
+  </form>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script type="module" src="/js/auth.js"></script>
+</body>
+</html>

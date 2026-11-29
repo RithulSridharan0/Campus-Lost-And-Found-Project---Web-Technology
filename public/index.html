@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Campus Lost &amp; Found</title>
+<meta name="description" content="Report and find lost items on the Sai University campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<section class="hero container">
+  <div>
+    <h1>Your missing items might be here, check with fellow peers here!</h1>
+    <p class="lead">Report what you lost, list what you found, and message each other to get belongings back to their owners.</p>
+    <form id="hero-search" class="hero-search" role="search">
+      <div><label class="sr-only" for="q">Search items</label><input id="q" name="q" type="search" placeholder="Search for keys, ID card, bottle"></div>
+      <div><label class="sr-only" for="type">Listing type</label><select id="type" name="type"><option value="">Lost and found</option><option value="lost">Lost</option><option value="found">Found</option></select></div>
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <p class="hero-actions"><a class="btn btn-lost" href="/post.html?type=lost">I lost something</a> <a class="btn btn-found" href="/post.html?type=found">I found something</a></p>
+  </div>
+  <div class="hero-tag" aria-hidden="true"><div class="big-tag"><span class="hole"></span><strong>Hold for owner</strong><small>Library, Main Block, Cafeteria, Hostels</small></div></div>
+</section>
+<section class="container section">
+  <div class="section-head"><h2>Recently reported</h2><a href="/browse.html">See all items</a></div>
+  <div id="recent" class="grid" aria-live="polite"><p class="muted">Loading items…</p></div>
+</section>
+<section class="container section steps">
+  <h2>How it works</h2>
+  <ol>
+    <li><h3>Post a report</h3><p>Describe the item, where and when it went missing or was found, and add a photo if you have one.</p></li>
+    <li><h3>Search and comment</h3><p>Browse listings, filter by category or place, and use the comments to ask questions.</p></li>
+    <li><h3>Claim and collect</h3><p>Submit a claim. The poster reviews it and shares contact details once approved.</p></li>
+  </ol>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script type="module" src="/js/home.js"></script>
+</body>
+</html>

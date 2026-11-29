@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse items | Campus Lost &amp; Found</title>
+<meta name="description" content="Report and find lost items on the Sai University campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+<section class="container section">
+  <h1>Browse lost and found items</h1>
+  <form id="filters" class="filters" role="search">
+    <div class="field"><label for="f-q">Keyword</label><input id="f-q" name="q" type="search" placeholder="e.g. keys, bottle"></div>
+    <div class="field"><label for="f-type">Type</label><select id="f-type" name="type"><option value="">Lost and found</option><option value="lost">Lost</option><option value="found">Found</option></select></div>
+    <div class="field"><label for="f-cat">Category</label><select id="f-cat" name="category"><option value="">All categories</option><option value="Electronics">Electronics</option><option value="Books &amp; Stationery">Books &amp; Stationery</option><option value="ID &amp; Cards">ID &amp; Cards</option><option value="Keys">Keys</option><option value="Clothing">Clothing</option><option value="Bags">Bags</option><option value="Accessories">Accessories</option><option value="Other">Other</option></select></div>
+    <div class="field"><label for="f-loc">Location</label><input id="f-loc" name="location" type="text" placeholder="e.g. Library"></div>
+    <div class="field"><label for="f-status">Status</label><select id="f-status" name="status"><option value="">Any</option><option value="open">Open</option><option value="claimed">Claimed</option></select></div>
+    <div class="field"><label for="f-sort">Sort by</label><select id="f-sort" name="sort"><option value="">Recently posted</option><option value="newest">Date: newest first</option><option value="oldest">Date: oldest first</option></select></div>
+    <div class="filters-actions"><button class="btn btn-ghost" type="reset">Clear</button></div>
+  </form>
+  <p id="count" class="muted" aria-live="polite"></p>
+  <div id="results" class="grid"></div>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script type="module" src="/js/browse.js"></script>
+</body>
+</html>
