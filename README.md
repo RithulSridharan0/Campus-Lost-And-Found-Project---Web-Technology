@@ -26,10 +26,10 @@ Students report lost or found items, search and filter listings, comment on post
 6. **User dashboard** - manage own listings (edit, mark claimed, delete) and claims.
 7. **Admin dashboard** - all listings, claims and users, status control, statistics and a category chart.
 8. **Comments** - a comment section under every post (expand on Browse, or open the item page).
-9. **Custom feature** - *duplicate-item alert* while posting, plus *date sorting*. Confirm with your instructor that this is approved.
+9. **Custom feature** - *duplicate-item alert* while posting, plus *date sorting*. 
 
 ## Run locally (macOS)
-1. Install the tools: Homebrew, Node.js LTS, Git (see the setup guide you were given).
+1. Install the tools: Homebrew, Node.js LTS, Git.
 2. `cd` into this folder and run `npm install`.
 3. Copy the environment file: `cp .env.example .env`, then edit `.env`:
    - `MONGODB_URI` - connection string from MongoDB Atlas
@@ -93,6 +93,6 @@ docs/                report outline
 3. On render.com choose **New > Web Service**, connect the GitHub repo.
 4. Build command: `npm install`. Start command: `npm start`. Instance type: Free.
 5. Add environment variables `MONGODB_URI` and `JWT_SECRET`.
-6. After the first deploy, run `npm run seed` once from your Mac with the same `MONGODB_URI` in your `.env` so the live site has the sample data.
+6. Run npm run seed once with the production MONGODB_URI in .env so the live site has the sample data.
 7. Free instances sleep after inactivity, so open the URL before your demo to wake it up.
 
